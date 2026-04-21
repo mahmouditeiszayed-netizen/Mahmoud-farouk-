@@ -1,0 +1,8 @@
+{
+  "name": "Remix: حكاية بستان الفواكه",
+  "description": "تطبيق تفاعلي يحكي قصة ممتعة للأطفال عن أنواع الفواكه وفوائدها من خلال مغامرة في بستان سحري.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

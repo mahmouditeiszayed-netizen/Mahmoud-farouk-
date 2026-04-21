@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Zeyada&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Zeyada", cursive;
+}
+
+body {
+  @apply bg-[#FEFCE8] text-[#422006];
+  direction: rtl;
+}
+
+.story-card-vibrant {
+  @apply bg-white rounded-[3rem] shadow-2xl border-4 border-[#FDE047] relative overflow-hidden;
+}
+
+.btn-primary {
+  @apply px-8 py-4 bg-[#4ADE80] text-white rounded-2xl font-bold text-lg shadow-lg hover:scale-105 active:scale-95 transition-all;
+}
+
+.btn-secondary {
+  @apply px-8 py-4 bg-[#FDE047] text-[#854D0E] rounded-2xl font-bold text-lg shadow-md hover:brightness-105 active:scale-95 transition-all;
+}
+
+.fruit-feature-tag {
+  @apply px-4 py-1 bg-[#FDE047] rounded-full text-xs font-bold uppercase tracking-wider mb-4 inline-block text-[#854D0E];
+}
